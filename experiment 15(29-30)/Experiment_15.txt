@@ -1,0 +1,32 @@
+Lab No. 29–30: Responsive News Portal Using Media Queries
+
+Aim: Create a responsive webpage for a news portal that works across mobile phones, tablets, and desktops using viewport units, relative units, breakpoints, and media queries.
+
+Concept Used:
+
+1) Responsive design: Adapts a layout to different screen sizes.
+2) Viewport meta tag: Sets the page viewport for mobile browsers.
+3) Relative units: %, em, rem, vw, and vh can size content relative to another value or viewport.
+4) Breakpoint: A screen-width threshold where layout rules change.
+5) Media query: Applies CSS rules when specified media conditions are met.
+6) Flexible layout: Grid, Flexbox, and fluid widths help content adapt.
+
+Application: A responsive news portal improves readability and navigation on phones, tablets, and desktop screens.
+
+Compilation and Execution:
+Step 1: Create index.html and style.css.
+Step 2: Add a news header, navigation, main story, article list, and sidebar.
+Step 3: Add the viewport meta tag in the HTML head.
+Step 4: Use relative units such as rem, %, and vw where appropriate.
+Step 5: Create a desktop layout using CSS Grid or Flexbox.
+Step 6: Add media queries for tablet and mobile breakpoints.
+Step 7: Adjust navigation, columns, font sizes, and spacing at smaller widths.
+Step 8: Test the page at multiple browser widths and confirm that content remains readable.
+
+
+
+
+
+
+
+Ehsaas [2610991001] (G12)

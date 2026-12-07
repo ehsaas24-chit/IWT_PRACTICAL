@@ -1,0 +1,33 @@
+Lab No. 23–24: CSS Selectors, Specificity, and Inheritance
+
+Aim: Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity and inheritance.
+
+Concept Used:
+
+1) Element selector: Targets elements by tag name.
+2) Class selector: Targets elements using a class attribute.
+3) ID selector: Targets the element with a particular ID.
+4) Attribute selector: Targets elements based on an attribute or attribute value.
+5) Combined selectors: Combine selectors to target more specific elements.
+6) Specificity: Determines which competing CSS rule is applied.
+7) Inheritance: Some CSS properties pass from a parent element to its descendants.
+
+Application: Understanding selectors and the CSS cascade helps style profile components precisely and resolve conflicting style rules.
+
+Compilation and Execution:
+Step 1: Create index.html and style.css for a student profile.
+Step 2: Add profile elements such as a heading, paragraph, link, and list.
+Step 3: Apply an element selector to style general page content.
+Step 4: Add class and ID selectors to style selected profile sections.
+Step 5: Add an attribute selector, for example to style links with a chosen target attribute.
+Step 6: Demonstrate a combined selector such as .profile p.
+Step 7: Create two rules that compete for an element and observe specificity.
+Step 8: Set an inheritable property on a parent and observe its effect on child elements.
+
+
+
+
+
+
+
+Ehsaas [2610991001] (G12)

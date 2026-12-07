@@ -1,0 +1,32 @@
+Lab No. 7–8: Course Information Webpage
+
+Aim: Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Concept Used:
+
+1) Ordered list: <ol> displays items in sequence.
+2) Unordered list: <ul> displays items with bullets.
+3) Nested lists: A list can be placed inside a list item to show subtopics.
+4) Tables: <table>, <tr>, <th>, and <td> organize tabular information.
+5) Hyperlinks: <a> connects to another page or resource.
+6) Navigation: A <nav> region groups links to important page sections.
+
+Application: A course information page can present subjects, modules, schedules, credits, and useful academic resources in an organized way.
+
+Compilation and Execution:
+Step 1: Create index.html and add the HTML5 structure.
+Step 2: Add a page heading and a navigation menu with links to page sections.
+Step 3: Use an ordered list for a numbered course/module sequence.
+Step 4: Use an unordered list for course features or prerequisites.
+Step 5: Add a nested list to show topics under a module.
+Step 6: Create a table for a sample timetable or course details, including table headings.
+Step 7: Add useful hyperlinks and matching section IDs.
+Step 8: Open the page in a browser and test every navigation link.
+
+
+
+
+
+
+
+Ehsaas [2610991001] (G12)

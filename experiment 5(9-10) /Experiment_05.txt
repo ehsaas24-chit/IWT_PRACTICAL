@@ -1,0 +1,32 @@
+Lab No. 9–10: College Event Webpage With Multimedia
+
+Aim: Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Concept Used:
+
+1) Images: <img> displays an image; its alt attribute provides alternative text.
+2) Audio: <audio controls> embeds audio with browser playback controls.
+3) Video: <video controls> embeds video content.
+4) Sources: <source> can provide media files and MIME types.
+5) Attributes: src, controls, width, height, and alt configure media elements.
+6) File paths: Relative paths connect the HTML page to media stored in the project.
+
+Application: An event webpage can advertise a college function and provide visual information, an audio announcement, and a video preview.
+
+Compilation and Execution:
+Step 1: Create a project folder with index.html and a media subfolder.
+Step 2: Add an event title, date, venue, and description.
+Step 3: Place an event image in the media folder and add it using <img> with meaningful alt text.
+Step 4: Add an audio file using <audio controls> and a valid <source>.
+Step 5: Add a video file using <video controls> and a valid <source>.
+Step 6: Use appropriate dimensions and ensure media paths are correct.
+Step 7: Save and open the page in a browser.
+Step 8: Test image display and audio/video playback. Use media files that you are permitted to use.
+
+
+
+
+
+
+
+Ehsaas [2610991001] (G12)

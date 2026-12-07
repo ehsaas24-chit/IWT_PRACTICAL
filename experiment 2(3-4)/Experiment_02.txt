@@ -1,0 +1,31 @@
+Lab No. 3–4: Basic HTML5 Personal Profile Webpage
+
+Aim: Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Concept Used:
+
+1) HTML5: The markup language used to structure webpage content.
+2) Document structure: <!DOCTYPE html>, <html>, <head>, and <body>.
+3) Headings and paragraphs: <h1> to <h6> and <p> organize text.
+4) Text formatting: Elements such as <strong>, <em>, and <mark> add meaning or emphasis.
+5) Comments: <!-- comment --> adds notes that are not displayed on the page.
+6) Hyperlinks: <a href="..."> creates clickable links.
+
+Application: A personal profile webpage can present a student's introduction, interests, skills, and contact links in a clear and accessible format.
+
+Compilation and Execution:
+Step 1: Open VS Code and create a folder for the practical.
+Step 2: Create a file named index.html.
+Step 3: Add the HTML5 document structure and a suitable page title.
+Step 4: Add headings and paragraphs describing a sample personal profile.
+Step 5: Demonstrate text formatting, an HTML comment, and at least one hyperlink.
+Step 6: Save the file and open it in a browser, or use the Live Server extension.
+Step 7: Verify that the content and hyperlink display and work correctly.
+
+
+
+
+
+
+
+Ehsaas [2610991001] (G12)

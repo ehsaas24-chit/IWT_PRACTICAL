@@ -1,0 +1,33 @@
+Lab No. 19–20: Accessibility Improvements to a College/Student Webpage
+
+Aim: Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+Concept Used:
+
+1) Semantic HTML: Gives page regions meaningful structure.
+2) Labels: Connect form instructions with their corresponding controls.
+3) Alternative text: The alt attribute provides a text alternative for meaningful images.
+4) Keyboard accessibility: Interactive controls should be reachable and usable with a keyboard.
+5) Focus indicator: Shows which element currently has keyboard focus.
+6) Link text: Descriptive text explains the destination or purpose of a link.
+7) Accessibility checks: Browser tools can help identify common accessibility issues.
+
+Application: Accessibility improvements make a college webpage easier to use for people with different abilities, devices, and input methods.
+
+Compilation and Execution:
+Step 1: Open the college/student webpage created earlier.
+Step 2: Replace generic page containers with appropriate semantic elements where suitable.
+Step 3: Add meaningful labels to all form controls.
+Step 4: Add descriptive alt text to meaningful images; use empty alt text for decorative images.
+Step 5: Ensure links and buttons have clear names and valid destinations.
+Step 6: Test navigation using the keyboard, including Tab, Shift+Tab, and Enter.
+Step 7: Confirm that keyboard focus is visible and that the page has a logical heading order.
+Step 8: Use browser accessibility tools to inspect the page and correct reported issues.
+
+
+
+
+
+
+
+Ehsaas [2610991001] (G12)

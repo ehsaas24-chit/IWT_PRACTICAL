@@ -1,0 +1,33 @@
+Lab No. 27–28: Responsive Food Menu/Product Catalogue Using Flexbox
+
+Aim: Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+Concept Used:
+
+1) Flex container: display: flex establishes a flex formatting context.
+2) flex-direction: Controls the main axis direction.
+3) justify-content: Aligns and distributes items along the main axis.
+4) align-items: Aligns items along the cross axis.
+5) flex-wrap: Allows items to wrap onto additional lines.
+6) gap: Adds spacing between flex items.
+7) flex-grow, flex-shrink, and flex-basis: Control how items size within the available space.
+
+Application: Flexbox makes it easier to arrange menu items or product cards in adaptable rows or columns across different screen widths.
+
+Compilation and Execution:
+Step 1: Create index.html and style.css.
+Step 2: Add a catalogue or food menu container with several item cards.
+Step 3: Set the container to display: flex.
+Step 4: Use justify-content and align-items to control alignment.
+Step 5: Add gap to create consistent spacing.
+Step 6: Use flex-wrap: wrap so items can move to another row.
+Step 7: Adjust flex-basis or card widths to control item sizing.
+Step 8: Resize the browser and verify that the items rearrange without horizontal overflow.
+
+
+
+
+
+
+
+Ehsaas [2610991001] (G12)

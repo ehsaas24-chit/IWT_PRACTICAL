@@ -1,0 +1,33 @@
+Lab No. 25–26: Product/Service Card Layout and CSS Box Model
+
+Aim: Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Concept Used:
+
+1) Content: The text, image, or other material inside an element.
+2) Padding: Space between the content and border.
+3) Border: The boundary around the padding and content.
+4) Margin: Space outside an element's border.
+5) Width and height: Set the dimensions of an element.
+6) Background: Sets an element's background color or image.
+7) box-sizing: border-box includes padding and border in the declared width and height.
+
+Application: A card layout can present products or services with consistent dimensions, readable descriptions, and clearly visible actions.
+
+Compilation and Execution:
+Step 1: Create index.html and style.css.
+Step 2: Add a container with at least three product or service cards.
+Step 3: Add a title, description, optional image, and action link or button to each card.
+Step 4: Set card width and height using CSS.
+Step 5: Apply padding, margin, border, and background styles.
+Step 6: Demonstrate box-sizing: content-box and box-sizing: border-box, then compare the layout.
+Step 7: Align the cards neatly and check for overflow.
+Step 8: Open the page in a browser and inspect the box model using Developer Tools.
+
+
+
+
+
+
+
+Ehsaas [2610991001] (G12)

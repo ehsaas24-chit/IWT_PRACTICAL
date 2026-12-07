@@ -1,0 +1,32 @@
+Lab No. 5–6: Department Webpage Using Semantic HTML5
+
+Aim: Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+Concept Used:
+
+1) Semantic HTML: Elements describe the meaning and role of page content.
+2) <header>: Introductory content or a page/section heading.
+3) <nav>: A section containing navigation links.
+4) <section> and <article>: Group related content and self-contained content.
+5) <aside>: Holds related or supplementary information.
+6) <footer>: Contains footer information such as contact details or copyright.
+
+Application: Semantic structure makes a department website easier to understand, maintain, navigate, and interpret with assistive technologies.
+
+Compilation and Execution:
+Step 1: Create a project folder and an index.html file.
+Step 2: Add the HTML5 document structure.
+Step 3: Create a <header> with the department name and a <nav> with links.
+Step 4: Add <section> elements for the department introduction, programs, and faculty.
+Step 5: Place a news item or department announcement in an <article>.
+Step 6: Add related links or contact information in an <aside>.
+Step 7: Add a <footer> and save the file.
+Step 8: Open the page in a browser and inspect the semantic structure.
+
+
+
+
+
+
+
+Ehsaas [2610991001] (G12)

@@ -1,0 +1,33 @@
+Lab No. 21–22: Webpage Styling Using CSS
+
+Aim: Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Concept Used:
+
+1) CSS: Controls the presentation and layout of HTML content.
+2) Inline CSS: Uses the style attribute on an HTML element.
+3) Internal CSS: Uses a <style> element in the document head.
+4) External CSS: Uses a separate .css file linked with <link>.
+5) Selectors: Target elements, classes, IDs, and other groups of elements.
+6) Colors and units: CSS supports named colors, hexadecimal values, RGB values, px, %, em, and rem.
+7) Typography: font-family, font-size, font-weight, and line-height control text appearance.
+
+Application: CSS allows a webpage to use consistent colors, typography, spacing, and text presentation while keeping content and presentation organized.
+
+Compilation and Execution:
+Step 1: Create index.html and style.css.
+Step 2: Add sample headings, paragraphs, and other content to the HTML page.
+Step 3: Apply one inline style to a sample element.
+Step 4: Add an internal <style> block and demonstrate a selector.
+Step 5: Link style.css and define external styles for the page.
+Step 6: Demonstrate element and class selectors, colors, units, and typography.
+Step 7: Save both files and open index.html in a browser.
+Step 8: Inspect the page and confirm that all three CSS methods are demonstrated.
+
+
+
+
+
+
+
+Ehsaas [2610991001] (G12)

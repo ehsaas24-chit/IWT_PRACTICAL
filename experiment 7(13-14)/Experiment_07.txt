@@ -1,0 +1,33 @@
+Lab No. 13–14: HTML5 Form Validation
+
+Aim: Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+Concept Used:
+
+1) required: Makes a field mandatory.
+2) type="email": Checks that an entered value follows an email-address format.
+3) pattern: Specifies a regular-expression pattern for accepted input.
+4) minlength and maxlength: Set minimum and maximum text lengths.
+5) min and max: Set numeric or date boundaries where applicable.
+6) placeholder: Displays a short input hint.
+7) Browser validation: The browser checks constraints when a form is submitted.
+
+Application: Client-side validation helps users correct incomplete or incorrectly formatted registration details before submitting a form. Server-side validation is still required in real applications.
+
+Compilation and Execution:
+Step 1: Open the student registration form created in the previous practical.
+Step 2: Add required to fields that must be completed.
+Step 3: Use type="email" for the email field.
+Step 4: Set minlength and maxlength for suitable text fields.
+Step 5: Apply min and max to a numeric field where appropriate.
+Step 6: Add a pattern to a field that needs a defined format.
+Step 7: Save the file and open it in a browser.
+Step 8: Submit the form with missing or invalid values, then with valid sample values, and observe the browser's validation messages.
+
+
+
+
+
+
+
+Ehsaas [2610991001] (G12)

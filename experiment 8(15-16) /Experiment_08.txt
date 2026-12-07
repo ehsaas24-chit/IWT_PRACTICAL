@@ -1,0 +1,33 @@
+Lab No. 15–16: Online College Course Webpage and Basic SEO
+
+Aim: Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Concept Used:
+
+1) Page title: <title> defines the title shown in the browser tab and search results.
+2) Meta description: Summarizes the page content.
+3) Viewport meta tag: Helps the page display appropriately on mobile devices.
+4) Favicon: A small site icon linked with <link rel="icon">.
+5) Semantic elements: Describe the roles of page regions.
+6) Headings: Organize content into a meaningful hierarchy.
+7) Basic SEO: Clear titles, descriptive content, meaningful headings, and useful links help discoverability.
+
+Application: A course webpage can present course details clearly and use page metadata and semantic structure to improve usability and search-engine understanding.
+
+Compilation and Execution:
+Step 1: Create index.html and an assets folder for the favicon.
+Step 2: Add a meaningful <title> inside <head>.
+Step 3: Add charset, viewport, and description meta tags.
+Step 4: Link a favicon using <link rel="icon"> and a valid file path.
+Step 5: Use semantic page regions such as <header>, <nav>, <main>, <section>, and <footer>.
+Step 6: Add a clear main heading and logically ordered subheadings.
+Step 7: Write an informative course description and descriptive link text.
+Step 8: Open the page in a browser and verify the title, favicon, and layout.
+
+
+
+
+
+
+
+Ehsaas [2610991001] (G12)
