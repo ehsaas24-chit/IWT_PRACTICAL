@@ -1,0 +1,101 @@
+/* element selector + inheritance: children inherit font and color from body */
+body{font-family:Verdana,sans-serif;color:#333;background:#eef2f7}
+.container{max-width:600px;margin:20px auto}
+/* ID selector */
+#main-title{color:#0d47a1;text-align:center}
+/* class selector */
+.profile-card{background:#fff;padding:15px;border-radius:8px;box-shadow:0 2px 6px #0003}
+.info{margin:5px 0}
+/* combined selector (element + class) */
+p.highlight{background:#fff3cd}
+/* descendant selector */
+.profile-card span{color:crimson;font-weight:bold}
+/* child selector */
+.container > h3{border-bottom:2px solid #0d47a1}
+/* grouping selector */
+h2,h3{font-family:Georgia,serif}
+/* attribute selectors */
+a[target="_blank"]{color:green}
+input[type="text"]{border:2px solid blue}
+input[type="email"]{border:2px solid orange}
+/* adjacent sibling */
+h3 + ul{background:#e8f5e9}
+/* universal selector */
+ul *{margin:0}
+/* Specificity: element < class < id */
+b{color:gray}
+.spec{color:blue}
+#spec{color:red}   /* wins: ID has highest specificity */
+
+/*
+  style.css — lab-23-24-student-profile-selectors/style.css
+ Stylesheet purpose: this file controls presentation for its related page.
+ Keep related rules together so future changes are easy to locate.
+ Use consistent indentation and one declaration per line.
+ Prefer reusable classes for styles shared by multiple elements.
+ Use element selectors for broad defaults rather than one-off styling.
+ Use class selectors for reusable visual patterns.
+ Use ID selectors sparingly because they are difficult to override.
+ Keep selector specificity as low as practical.
+ Use CSS custom properties for colors and repeated design values.
+ Choose a small, consistent color palette for the page.
+ Check text contrast against every background color.
+ Use a readable base font size and line height.
+ Choose font stacks with sensible system fallbacks.
+ Use max-width to keep long text lines comfortable to read.
+ Use box-sizing border-box to make sizing easier to reason about.
+ Use margin to create space outside an element.
+ Use padding to create space inside an element.
+ Use gap for spacing between flex or grid children.
+ Use Flexbox for one-dimensional alignment and distribution.
+ Use Grid for two-dimensional page or card layouts.
+ Use minmax when grid tracks need flexible minimum and maximum sizes.
+ Use percentages or flexible units when the layout should adapt.
+ Use rem for spacing and sizing that should follow root font size.
+ Avoid fixed widths that cause horizontal scrolling on phones.
+ Use max-width for images so they do not overflow their containers.
+ Set height to auto for images that should preserve their ratio.
+ Use object-fit when an image must fill a fixed visual area.
+ Use border-radius consistently across related components.
+ Use subtle borders to separate content without adding visual clutter.
+ Use box-shadow only when it improves hierarchy or depth.
+ Keep hover effects subtle and predictable.
+ Add focus-visible styles for keyboard users.
+ Do not remove browser focus outlines without providing a replacement.
+ Use transitions only for properties that animate smoothly.
+ Respect reduced-motion preferences for nonessential animation.
+ Use media queries to adapt layouts at appropriate breakpoints.
+ Test breakpoints with real content, not only empty boxes.
+ Let navigation wrap or collapse when horizontal space is limited.
+ Ensure buttons remain large enough to tap comfortably.
+ Check that text does not become too small on mobile devices.
+ Use overflow rules carefully so content is not accidentally hidden.
+ Use position fixed only when an element should remain in the viewport.
+ Use position sticky when an element should stick within its container.
+ Keep z-index values organized to avoid stacking conflicts.
+ Use pseudo-elements for decoration rather than meaningful content.
+ Use pseudo-classes such as hover, focus, and checked for states.
+ Keep print styles in mind if the page may be printed.
+ Remove obsolete rules after changing the page structure.
+ Inspect the browser developer tools for unexpected overrides.
+ Check the console and network panel when styles fail to load.
+ Test the final stylesheet at both desktop and mobile widths.
+ These notes are comments only and do not change the rendered design.
+ Stylesheet purpose: this file controls presentation for its related page.
+ Keep related rules together so future changes are easy to locate.
+ Use consistent indentation and one declaration per line.
+ Prefer reusable classes for styles shared by multiple elements.
+ Use element selectors for broad defaults rather than one-off styling.
+ Use class selectors for reusable visual patterns.
+ Use ID selectors sparingly because they are difficult to override.
+ Keep selector specificity as low as practical.
+ Use CSS custom properties for colors and repeated design values.
+ Choose a small, consistent color palette for the page.
+ Check text contrast against every background color.
+ Use a readable base font size and line height.
+ Stylesheet purpose: this file controls presentation for its related page.
+ Keep related rules together so future changes are easy to locate.
+ Use consistent indentation and one declaration per line.
+ Prefer reusable classes for styles shared by multiple elements.
+ Use element selectors for broad defaults rather than one-off styling.
+*/
